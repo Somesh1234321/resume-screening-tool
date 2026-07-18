@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Output files (generated, don't need to commit)
+output/*.csv
+
+# OS files
+.DS_Store
